@@ -1,5 +1,9 @@
-## Release Flow  
+## Release  
 1. Create a PR to bump the package version using the [GitHub Action](https://github.com/coseeing/Access8MathWeb/actions/workflows/create-bump-package-version.yml).  
-2. Approve and merge the PR created in step 1.
-2. Create a new release with tagging. Please ensure the tag matches the version you bumped.  
-3. The follow-up actions will handle the rest.
+2. Approve and merge the PR created in step 1.  
+3. Create a new release with tagging. Please ensure the tag matches the version you bumped.  
+4. The follow-up actions will handle the rest.
+
+## What will be done by creating a GitHub release  
+1. The web page will be bundled and uploaded to S3.  
+2. The Windows installer will be built and uploaded to the GitHub release.
