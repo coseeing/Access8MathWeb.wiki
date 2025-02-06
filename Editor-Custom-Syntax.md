@@ -1,5 +1,3 @@
-## Demo
-
 ```md
 ## Math Question
 
