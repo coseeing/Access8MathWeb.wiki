@@ -3,6 +3,7 @@
 2. Approve and merge the PR created in step 1.  
 3. Create a new release with tagging. Please ensure the tag matches the version you bumped.  
 4. The follow-up actions will handle the rest.
+5. Then use this [github action](https://github.com/coseeing/devops/actions/workflows/access8math-web-production-deploy.yml) in `devops` to deploy the Release.
 
 ## What will be done by creating a GitHub release  
 1. The web page will be bundled and uploaded to S3.  
