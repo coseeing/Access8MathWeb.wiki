@@ -2,7 +2,7 @@
 1. Create a PR to bump the package version using the [GitHub Action](https://github.com/coseeing/Access8MathWeb/actions/workflows/create-bump-package-version.yml).  
 2. Approve and merge the PR created in step 1.  
 3. Create a new release with tagging. Please ensure the tag matches the version you bumped.  
-4. The follow-up actions will handle the rest.
+4. The follow-up actions will take care of the rest.
 5. Then use this [github action](https://github.com/coseeing/devops/actions/workflows/access8math-web-production-deploy.yml) in `devops` to deploy the Release.
 
 ## What will be done by creating a GitHub release  
